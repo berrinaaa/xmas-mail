@@ -378,7 +378,7 @@ async function buildTree() {
 
     // Jalankan animasi pohon sampai selesai
     await animateChristmasTree();
-    await wait(2000);
+    await wait(100);
     // Setelah selesai, otomatis munculkan overlay gelap + kartu flip
     letterScene.classList.add("active");
     startButton.disabled = false;
@@ -398,6 +398,6 @@ letterScene.addEventListener("click", (event) => {
         letterScene.classList.remove("active");
         setTimeout(() => {
             cardInner.classList.remove("is-flipped");
-        }, 600);
+        }, 400);
     }
 });
